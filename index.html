@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ishu Sharma — Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- Grid background -->
+  <div class="grid-bg"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">IS<span class="blink">_</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#achievements">achievements</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <div class="nav-tag">v1.0.0</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <span class="dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="line-reveal">Ishu</span>
+        <span class="line-reveal delay-1">Sharma</span>
+      </h1>
+      <p class="hero-role"><span class="typed-text"></span><span class="cursor">|</span></p>
+      <p class="hero-bio">
+        Computer Science undergrad at LPU passionate about building intelligent systems,
+        solving DSA challenges, and shipping real products. Currently exploring ML, LLMs, and fullstack web.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="mailto:ishusharma8551@gmail.com" class="btn-ghost">Get in touch →</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="300">0</span><span>+</span>
+          <span class="stat-label">DSA Problems</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="2">0</span>
+          <span class="stat-label">Live Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="1">0</span>
+          <span class="stat-label">Patent Filed</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-frame">
+        <div class="photo-corner tl"></div>
+        <div class="photo-corner tr"></div>
+        <div class="photo-corner bl"></div>
+        <div class="photo-corner br"></div>
+        <img src="pp.jpeg" alt="Ishu Sharma" class="photo" />
+        <div class="photo-scan"></div>
+      </div>
+      <div class="photo-tag">
+        <span class="mono">cgpa: 6.7</span>
+        <span class="mono">lpu, punjab</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-header">
+      <span class="section-num mono">01</span>
+      <h2>Skills &amp; Stack</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <div class="skill-group-label mono">// languages</div>
+        <div class="skill-tags">
+          <span class="tag">Java</span>
+          <span class="tag">C++</span>
+          <span class="tag">Python</span>
+          <span class="tag">C</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label mono">// frameworks &amp; ai</div>
+        <div class="skill-tags">
+          <span class="tag tag-accent">LLMs</span>
+          <span class="tag tag-accent">RAG</span>
+          <span class="tag tag-accent">Scikit-learn</span>
+          <span class="tag tag-accent">Pandas</span>
+          <span class="tag tag-accent">NumPy</span>
+          <span class="tag tag-accent">Streamlit</span>
+          <span class="tag tag-accent">Flask</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label mono">// tools &amp; platforms</div>
+        <div class="skill-tags">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Google Colab</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-label mono">// soft skills</div>
+        <div class="skill-tags">
+          <span class="tag tag-soft">Problem-Solving</span>
+          <span class="tag tag-soft">Team Player</span>
+          <span class="tag tag-soft">Project Mgmt</span>
+          <span class="tag tag-soft">Adaptability</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-header">
+      <span class="section-num mono">02</span>
+      <h2>Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">ML</div>
+          <div class="project-links">
+            <a href="https://colab.research.google.com/drive/1zeRZEOhwdKyrW-LcpZXAdTJ0bphyA6e9?usp=sharing" target="_blank" class="proj-link">Colab ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Loan Default Risk Predictor</h3>
+        <p class="project-date mono">Nov 2025</p>
+        <p class="project-desc">
+          ML-powered loan approval prediction system with automated risk assessment. 
+          Compared KNN, Logistic Regression, Decision Tree, and Random Forest models 
+          with a Streamlit/Flask interface for real-time predictions.
+        </p>
+        <div class="project-tech">
+          <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Streamlit</span><span>Google Colab</span>
+        </div>
+        <div class="project-bar">
+          <div class="project-bar-fill" style="width: 0%" data-width="85%"></div>
+        </div>
+        <span class="project-bar-label mono">ML · Risk Analysis · FinTech</span>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">WB</div>
+          <div class="project-links">
+            <a href="https://github.com/ishusharma77/GRABFROMUS" target="_blank" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">GRABFROMUS</h3>
+        <p class="project-date mono">Apr 2025</p>
+        <p class="project-desc">
+          Fully functional online grocery shopping platform with responsive UI, 
+          user authentication, product filtering, cart management, and order handling. 
+          Focus on performance, accessibility and smooth UX.
+        </p>
+        <div class="project-tech">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>GitHub</span>
+        </div>
+        <div class="project-bar">
+          <div class="project-bar-fill" style="width: 0%" data-width="70%"></div>
+        </div>
+        <span class="project-bar-label mono">Web · E-Commerce · Fullstack</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS & CERTS -->
+  <section class="section" id="achievements">
+    <div class="section-header">
+      <span class="section-num mono">03</span>
+      <h2>Achievements &amp; Certs</h2>
+    </div>
+
+    <div class="ach-grid">
+      <div class="ach-col">
+        <h3 class="ach-sub">Achievements</h3>
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="mono tl-date">Aug 2025</span>
+              <p class="tl-title">Patent Published</p>
+              <p class="tl-desc">Filed patent on Indian Govt. website for a Real-Time Hand Gesture Recognition System method.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="mono tl-date">Dec 2024</span>
+              <p class="tl-title">300+ DSA Problems</p>
+              <p class="tl-desc">Solved over 300 problems on Neocolab, sharpening DSA and C++ skills.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="ach-col">
+        <h3 class="ach-sub">Certificates</h3>
+        <div class="cert-list">
+          <div class="cert-item reveal">
+            <div class="cert-issuer">INFOSYS</div>
+            <p class="cert-name">Computational Theory: Language Principle &amp; Finite Automata</p>
+            <span class="mono cert-date">Aug 2025</span>
+          </div>
+          <div class="cert-item reveal">
+            <div class="cert-issuer">INFOSYS</div>
+            <p class="cert-name">ChatGPT-4 Prompt Engineering: Generative AI &amp; LLM</p>
+            <span class="mono cert-date">Jul 2025</span>
+          </div>
+          <div class="cert-item reveal">
+            <div class="cert-issuer">NeoColab</div>
+            <p class="cert-name">Data Structures and Algorithms</p>
+            <span class="mono cert-date">Dec 2024</span>
+          </div>
+          <div class="cert-item reveal">
+            <div class="cert-issuer">Google</div>
+            <p class="cert-name">The Bits and Bytes of Computer Networking</p>
+            <span class="mono cert-date">Sep 2024</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-header">
+      <span class="section-num mono">04</span>
+      <h2>Education</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-year mono">2023 → Present</div>
+        <h3 class="edu-title">B.Tech — Computer Science &amp; Engineering</h3>
+        <p class="edu-place">Lovely Professional University, Punjab</p>
+        <div class="edu-score">CGPA: <strong>6.7</strong></div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-year mono">2021 – 2023</div>
+        <h3 class="edu-title">Intermediate (12th)</h3>
+        <p class="edu-place">MDN Public School, Rohtak, Haryana</p>
+        <div class="edu-score">66%</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-year mono">2019 – 2021</div>
+        <h3 class="edu-title">Matriculation (10th)</h3>
+        <p class="edu-place">ZAD Global School, Rohtak, Haryana</p>
+        <div class="edu-score">73%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <span class="section-num mono">05</span>
+      <h2>Contact</h2>
+    </div>
+    <div class="contact-wrap reveal">
+      <p class="contact-tagline">Let's build something great together.</p>
+      <div class="contact-links">
+        <a href="mailto:ishusharma8551@gmail.com" class="contact-item">
+          <span class="ci-icon">✉</span>
+          <span>ishusharma8551@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ishusharma1/" target="_blank" class="contact-item">
+          <span class="ci-icon">in</span>
+          <span>linkedin.com/in/ishusharma1</span>
+        </a>
+        <a href="https://github.com/ishusharma77" target="_blank" class="contact-item">
+          <span class="ci-icon">gh</span>
+          <span>github.com/ishusharma77</span>
+        </a>
+        <a href="tel:+919485884840" class="contact-item">
+          <span class="ci-icon">☎</span>
+          <span>+91-9485884840</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="mono">© 2025 Ishu Sharma</span>
+    <span class="mono">Built with ☕ &amp; curiosity</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
